@@ -1,0 +1,10 @@
+# One instance-class pattern per line. Supports bash glob wildcards (*, ?).
+# Lines starting with # and blank lines are ignored.
+# Edit this list to match your organization's approved RDS instance families.
+
+db.t3.*
+db.t4g.*
+db.r6g.*
+db.r6i.*
+db.m6g.*
+db.m6i.*

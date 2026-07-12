@@ -1,0 +1,6 @@
+# One required tag key per line. Lines starting with # and blank lines are ignored.
+# Every RDS instance must carry all of these tag keys (values aren't checked).
+
+Environment
+Owner
+CostCenter
